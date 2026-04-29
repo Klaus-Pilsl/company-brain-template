@@ -1,0 +1,40 @@
+# Kundenprofil: {{FIRMENNAME}}
+
+*ID: {{CLIENT_ID}} | Onboarding: {{DATUM}} | Berater: {{BERATER}}*
+
+---
+
+## 1. Stammdaten
+
+| Feld | Wert |
+|---|---|
+| Ansprechpartner | {{NAME}} |
+| Firma | {{FIRMENNAME}} |
+| Berater | {{BERATER}} |
+| Erstgespräch | {{DATUM_ERSTGESPRAECH}} |
+| Branche | {{BRANCHE}} |
+| Mitarbeiter | {{MITARBEITER}} |
+
+---
+
+## 2. DISG-Persönlichkeitsprofil
+
+*Wird aus IWK-Excel befüllt.*
+
+---
+
+## 3. Wachstums-Mindset
+
+*Wird aus IWK-Excel befüllt.*
+
+---
+
+## 4. Unternehmensbereiche
+
+*Wird aus IWK-Excel befüllt.*
+
+---
+
+## 5. Leistungsziele & Wachstumspotenzial (LZW)
+
+*Wird aus IWK-Excel befüllt.*

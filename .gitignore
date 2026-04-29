@@ -1,0 +1,43 @@
+# Ingest-Queue (wird verarbeitet und gelöscht, nicht versioniert)
+wiki/_ingest/
+
+# OS-Dateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor-Dateien
+*.swp
+*.swo
+*~
+.vscode/
+
+# Temporäre Dateien
+*.tmp
+*.bak
+
+# Sensible Daten (niemals ins Repo)
+**/secrets.*
+**/.env
+**/credentials.*
+**/private/
+
+# Obsidian Cache
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+wiki/.obsidian/cache
+wiki/.obsidian/plugins/*/data.json
+
+# Logs
+_logs/changes.md
+_logs/agent-events.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code lokale Settings
+.claude/settings.local.json
+
+# Client-Daten (niemals ins Repo des Templates)
+teams/client_onboarding/data/
